@@ -1,80 +1,40 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Community and/or Indigenous Relations Opportunities (Liaison), Tilbury LNG Expansion",
-        "company": "FortisBC",
-        "location": "Surrey, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4478192451/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 80,
-      "reasons": [
-        "track: strategic_comms (matched 'indigenous relations')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "sector match: 'lng'",
-        "local: Vancouver/BC (, bc)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 80/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Communications and Engagement Lead",
-        "company": "Vancouver School Board",
+        "title": "Coordinator, Education Programs & Communications",
+        "company": "The University of British Columbia",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4495042547/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 67,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Product Marketing Manager",
-        "company": "Canals",
-        "location": "United States; Canada",
-        "comp": null,
-        "url": "https://jobs.ashbyhq.com/canals/f1b481fb-80e7-4627-b050-c4871fe382f0",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Product Marketing Manager launching Canals\u2019 automation and AI software for wholesale distributors. Building messaging, go-to-market strategy, adoption, and cross-functional launch programs.",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
-      },
-      "score": 65,
-      "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "sector match: 'software'",
-        "Canada-eligible remote (canada)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 65/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Communications Coordinator",
-        "company": "Westlyn",
-        "location": "Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4495025654/",
+        "url": "https://www.linkedin.com/jobs/view/4495872963/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
       "score": 57,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "local: Vancouver/BC (vancouver)",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 57/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Investor Relations Manager",
+        "company": "Horizon Recruitment Inc",
+        "location": "Vancouver, BC",
+        "comp": null,
+        "url": "https://www.linkedin.com/jobs/view/4495326789/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
+      },
+      "score": 57,
+      "reasons": [
+        "track: strategic_comms (matched 'investor relations')",
         "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "local: Vancouver/BC (vancouver)",
