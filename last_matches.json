@@ -1,36 +1,78 @@
 {
-  "date": "2026-11-29",
-  "strong_matches": [],
-  "imperfect_matches": [
+  "date": "2026-11-30",
+  "strong_matches": [
     {
       "job": {
-        "title": "Coordinator, Education Programs & Communications",
-        "company": "The University of British Columbia",
-        "location": "Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4495872963/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
+        "title": "Unit Director, Scientific Services \u2013 Medical Communications",
+        "company": "Avalere",
+        "location": "United States; Canada",
+        "comp": "$165,000 - $185,000 per year",
+        "url": "https://jobs.lever.co/avalerehealth/75c5ac79-6de6-4688-9172-596d947b2b6e",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Unit Director shaping scientific strategy, medical communications, and client growth for Avalere Health\u2019s pharmaceutical and biotechnology clients. Leading scientific teams, evidence storytelling, workshops, and responsible AI-enabled delivery.",
+        "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
-      "score": 57,
+      "score": 77,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
+        "Canada-eligible remote (canada)",
+        "comp in your $100,000-$150,000 CAD target band (~$255,300 CAD) \u2014 above your ceiling, still shown",
+        "match score: 77/100"
       ]
     },
     {
       "job": {
-        "title": "Investor Relations Manager",
-        "company": "Horizon Recruitment Inc",
-        "location": "Vancouver, BC",
+        "title": "Technical Product Marketing Manager",
+        "company": "Fortra",
+        "location": "Canada",
+        "comp": "CA$80,000 - CA$100,000 per year CAD",
+        "url": "https://fortra.wd12.myworkdayjobs.com/fortracareers/job/canada-ontario/product-marketing-manager_r26-0245",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Technical Product Marketing Manager marketing Fortra\u2019s offensive-security products and training.\nCreating technical positioning, content, sales enablement, and go-to-market plans for cybersecurity audiences.",
+        "company_stage": "Private Equity / Late Growth (typically $500M-$1B+)"
+      },
+      "score": 75,
+      "reasons": [
+        "track: product_marketing (matched 'product marketing')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "sector match: 'cybersecurity'",
+        "Canada-eligible remote (canada)",
+        "comp meets the $100,000 CAD Track B floor (~$100,000 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
+        "match score: 75/100"
+      ]
+    }
+  ],
+  "imperfect_matches": [
+    {
+      "job": {
+        "title": "Director, Product Marketing & Strategy",
+        "company": "Village Farms International Inc.",
+        "location": "Delta, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4495326789/",
+        "url": "https://www.linkedin.com/jobs/view/4479237606/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
+      },
+      "score": 75,
+      "reasons": [
+        "track: product_marketing (matched 'product marketing')",
+        "Track B \u2014 sector not required",
+        "local: Vancouver/BC (, bc)",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 75/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Manager, Investor Relations",
+        "company": null,
+        "location": "Vancouver, BC",
+        "comp": null,
+        "url": "https://www.bcjobs.ca/jobs/manager-invertor-relations-vancouver-1683669",
+        "source": "BCjobs.ca",
+        "raw_description": "Manager, Investor Relations. Vancouver, BC",
+        "company_stage": "Unknown \u2014 BCjobs.ca list page doesn't show the employer"
       },
       "score": 57,
       "reasons": [
