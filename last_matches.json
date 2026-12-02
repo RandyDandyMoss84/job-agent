@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "strong_matches": [
     {
       "job": {
-        "title": "Solutions Product Marketing Manager",
-        "company": "Hitachi",
-        "location": "United States; Canada",
-        "comp": "$110,000 - $120,000 per year",
-        "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/deai-hv-ca-remote-on---toronto/solutions-product-marketing-manager_r0144509",
+        "title": "Product Marketing Manager, DBX Platforms",
+        "company": "Dropbox",
+        "location": "Canada",
+        "comp": "CA$173,400 - CA$234,600 per year CAD",
+        "url": "https://boards.greenhouse.io/dropbox/jobs/8412493",
         "source": "Remote Rocketship (CA)",
-        "raw_description": "Product Marketing Manager shaping positioning, messaging, and enablement for Hitachi Vantara\u2019s enterprise data infrastructure solutions. Owning go-to-market strategy across business applications, databases, resilience, and cloud.",
+        "raw_description": "Dropbox product marketing manager defining positioning and go-to-market strategy for DBX infrastructure platforms. Translating technical capabilities into customer adoption, sales motions, and commercial growth.",
         "company_stage": "Established / Large Enterprise (1000+ employees, funding stage unknown)"
       },
       "score": 75,
@@ -18,7 +18,28 @@
         "no explicit seniority keyword in title \u2014 check manually",
         "sector match: 'infrastructure'",
         "Canada-eligible remote (canada)",
-        "comp meets the $100,000 CAD Track B floor (~$165,600 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
+        "comp meets the $100,000 CAD Track B floor (~$234,600 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
+        "match score: 75/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Product Marketing Manager",
+        "company": "Kin Insurance",
+        "location": "United States; Canada",
+        "comp": "$139,000 - $166,500 per year",
+        "url": "https://jobs.ashbyhq.com/kin/42943609-7d58-4619-a0de-30ff54a2ae02",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Product Marketing Manager shaping positioning, campaigns, and landing-page tests for Kin\u2019s digital homeowners insurance business. Driving audience conversion across eligible U.S. states.",
+        "company_stage": "Unknown \u2014 no company-stage data available from this source"
+      },
+      "score": 75,
+      "reasons": [
+        "track: product_marketing (matched 'product marketing')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "Track B \u2014 sector not required",
+        "Canada-eligible remote (canada)",
+        "comp meets the $100,000 CAD Track B floor (~$229,770 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
         "match score: 75/100"
       ]
     }
@@ -26,43 +47,23 @@
   "imperfect_matches": [
     {
       "job": {
-        "title": "Digital Communications Advisor",
-        "company": "Cuso International",
-        "location": "Canada",
-        "comp": null,
-        "url": "https://apply.workable.com/cuso-international/j/56BFFC4C77",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Conseiller en communication num\u00e9rique pour Cuso International, organisation canadienne de d\u00e9veloppement. Gestion du site Web, r\u00e9cits d\u2019impact, r\u00e9seaux sociaux et optimisation des contenus pour REPSFECO au B\u00e9nin.",
+        "title": "manager, communications",
+        "company": "Energy NL",
+        "location": "St. John's (NL)",
+        "comp": "$34.62 to $89.74 hourly",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847516",
+        "source": "Job Bank Canada",
+        "raw_description": "manager, communications",
         "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
-      "score": 57,
+      "score": 68,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
         "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada-eligible remote (canada)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Community Engagement Lead, full-time, Bay Area Restoration Council, Hamilton, Ontario",
-        "company": null,
-        "location": null,
-        "comp": null,
-        "url": "https://goodwork.ca/jobs/community-engagement-public-participation-community-development-and-event-facilitator-jobs-76991",
-        "source": "GoodWork.ca",
-        "raw_description": "Community Engagement Lead, full-time, Bay Area Restoration Council, Hamilton, Ontario",
-        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
-      },
-      "score": 55,
-      "reasons": [
-        "track: strategic_comms (matched 'community engagement')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "sector match: 'energy'",
         "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 55/100"
+        "match score: 68/100"
       ]
     }
   ]
