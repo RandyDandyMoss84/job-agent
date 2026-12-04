@@ -1,44 +1,62 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "strong_matches": [
     {
       "job": {
-        "title": "Product Marketing Manager",
-        "company": "Procurify",
-        "location": "Vancouver",
-        "comp": "$97k \u2013 $121k CAD",
-        "url": "https://wellfound.com/jobs/5164982-product-marketing-manager",
-        "source": "Wellfound",
-        "raw_description": "Product Marketing Manager.  Remote-eligible: Canada.",
-        "company_stage": "Growth Stage"
+        "title": "Senior Technical Product Marketing Manager",
+        "company": "Level Access",
+        "location": "Canada",
+        "comp": "CA$99,970 - CA$140,000 per year CAD",
+        "url": "https://boards.greenhouse.io/levelaccess/jobs/8966212002",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Senior Technical Product Marketing Manager driving positioning, launches, and sales enablement for Level Access\u2019s digital accessibility platform. Turning market, competitive, and customer insights into growth.",
+        "company_stage": "Series A / Early Stage (typically $5M-$50M)"
       },
-      "score": 75,
+      "score": 85,
       "reasons": [
         "track: product_marketing (matched 'product marketing')",
-        "no explicit seniority keyword in title \u2014 check manually",
         "Track B \u2014 sector not required",
-        "local: Vancouver/BC (vancouver)",
-        "comp meets the $100,000 CAD Track B floor (~$121,000 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
-        "match score: 75/100"
+        "Canada-eligible remote (canada)",
+        "comp meets the $100,000 CAD Track B floor (~$140,000 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
+        "match score: 85/100"
       ]
     }
   ],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Senior Product Marketing Manager, Kafka and Data Streaming",
-        "company": "Solace",
-        "location": "Canada",
+        "title": "Senior Manager, Government and External Relations",
+        "company": "Woodfibre LNG",
+        "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://solace.bamboohr.com/careers/835",
+        "url": "https://www.linkedin.com/jobs/view/4497809341/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
+      },
+      "score": 90,
+      "reasons": [
+        "track: strategic_comms (matched 'external relations')",
+        "sector match: 'lng'",
+        "local: Vancouver/BC (vancouver)",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 90/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Senior Product Marketing Manager, Media Plan Management",
+        "company": "Guideline",
+        "location": "United States; Canada",
+        "comp": null,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702461",
         "source": "Remote Rocketship (CA)",
-        "raw_description": "Senior Product Marketing Manager leading Kafka product marketing at Solace, a real-time data platform for enterprise AI. Driving global launches, positioning, competitive intelligence, and sales enablement.",
-        "company_stage": "Established (founded ~2001, 25+ yrs old)"
+        "raw_description": "Product marketing leader owning launches, positioning and enablement for Guideline\u2019s media plan management software. Supporting advertisers, agencies and finance teams managing global media investments.",
+        "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
       "score": 75,
       "reasons": [
         "track: product_marketing (matched 'product marketing')",
-        "Track B \u2014 sector not required",
+        "sector match: 'software'",
         "Canada-eligible remote (canada)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
         "match score: 75/100"
@@ -46,147 +64,61 @@
     },
     {
       "job": {
-        "title": "International Communications Director",
-        "company": "Sim",
-        "location": "Canada",
+        "title": "Director, Communications",
+        "company": "Capilano University",
+        "location": "North Vancouver, BC",
         "comp": null,
-        "url": "https://ips.bamboohr.com/careers/39",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "International Communications Director leading SIM's global internal and external communications. Shaping storytelling, digital engagement, stakeholder relations, team development and crisis response.",
-        "company_stage": "Established (founded ~1982, 44+ yrs old)"
+        "url": "https://www.linkedin.com/jobs/view/4497655087/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
       },
       "score": 67,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada-eligible remote (canada)",
+        "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
         "match score: 67/100"
       ]
     },
     {
       "job": {
-        "title": "Product Marketing Manager",
-        "company": "Collabstr",
+        "title": "Indigenous Relations (IR) Engagement Lead",
+        "company": "Raise",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4481391990/",
+        "url": "https://www.linkedin.com/jobs/view/4497843482/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
-      "score": 65,
+      "score": 67,
       "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "Track B \u2014 sector not required",
+        "track: strategic_comms (matched 'indigenous relations')",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 65/100"
+        "match score: 67/100"
       ]
     },
     {
       "job": {
-        "title": "Product Marketing Manager \u2013 MongoDB",
-        "company": "Percona",
-        "location": "Worldwide; Canada-eligible",
+        "title": "Executive Assistant to the CFO \u2013 Board & Investor Relations",
+        "company": null,
+        "location": "North Vancouver, BC",
         "comp": null,
-        "url": "https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Product Marketing Manager positioning Percona\u2019s open-source MongoDB solutions against commercial alternatives. Owning launches, messaging, competitive intelligence, analyst relations, and sales enablement.",
-        "company_stage": "Established (founded ~2006, 20+ yrs old)"
+        "url": "https://www.bcjobs.ca/jobs/corporate-finance-coordinator-north-vancouver-1683617",
+        "source": "BCjobs.ca",
+        "raw_description": "Executive Assistant to the CFO \u2013 Board & Investor Relations. North Vancouver, BC",
+        "company_stage": "Unknown \u2014 BCjobs.ca list page doesn't show the employer"
       },
-      "score": 65,
+      "score": 57,
       "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "Track B \u2014 sector not required",
-        "Canada-eligible remote (canada)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 65/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Product Marketing Manager, MySQL",
-        "company": "Percona",
-        "location": "Worldwide; Canada-eligible",
-        "comp": null,
-        "url": "https://jobs.ashbyhq.com/percona/bd4ba8c4-0c13-4ac3-86c6-c4b502bf0a79",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Product Marketing Manager positioning Percona\u2019s open-source MySQL products against competing databases. Owning launches, messaging, analyst relations, sales enablement and community engagement globally.",
-        "company_stage": "Established (founded ~2006, 20+ yrs old)"
-      },
-      "score": 65,
-      "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "Track B \u2014 sector not required",
-        "Canada-eligible remote (canada)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 65/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Product Marketing Manager",
-        "company": "Procurify",
-        "location": "Canada",
-        "comp": null,
-        "url": "https://jobs.ashbyhq.com/procurify/4c439200-27b2-46d1-9f88-26e69c170440",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Product Marketing Manager shaping positioning and go-to-market for Procurify\u2019s AI procurement platform. Enabling Sales and partners across purchasing, AP automation, expenses, and payments.",
-        "company_stage": "Series B / Early Growth (typically $25M-$100M)"
-      },
-      "score": 65,
-      "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "Track B \u2014 sector not required",
-        "Canada-eligible remote (canada)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 65/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "corporate affairs manager",
-        "company": "City of Warman",
-        "location": "Warman (SK)",
-        "comp": "2027 Range: $110,231 - $134,925",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50853931",
-        "source": "Job Bank Canada",
-        "raw_description": "corporate affairs manager",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
-      },
-      "score": 55,
-      "reasons": [
-        "track: strategic_comms (matched 'corporate affairs')",
+        "track: strategic_comms (matched 'investor relations')",
         "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
-        "comp in your $100,000-$150,000 CAD target band (~$134,925 CAD)",
-        "match score: 55/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "communications manager",
-        "company": "City of Edmonton",
-        "location": "Edmonton (AB)",
-        "comp": "$29.00 to $88.00 hourly",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855357",
-        "source": "Job Bank Canada",
-        "raw_description": "communications manager",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
-      },
-      "score": 45,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
+        "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 45/100"
+        "match score: 57/100"
       ]
     }
   ]
