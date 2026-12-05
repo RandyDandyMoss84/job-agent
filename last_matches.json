@@ -1,74 +1,14 @@
 {
-  "date": "2026-12-04",
-  "strong_matches": [
-    {
-      "job": {
-        "title": "Senior Technical Product Marketing Manager",
-        "company": "Level Access",
-        "location": "Canada",
-        "comp": "CA$99,970 - CA$140,000 per year CAD",
-        "url": "https://boards.greenhouse.io/levelaccess/jobs/8966212002",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Senior Technical Product Marketing Manager driving positioning, launches, and sales enablement for Level Access\u2019s digital accessibility platform. Turning market, competitive, and customer insights into growth.",
-        "company_stage": "Series A / Early Stage (typically $5M-$50M)"
-      },
-      "score": 85,
-      "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "Track B \u2014 sector not required",
-        "Canada-eligible remote (canada)",
-        "comp meets the $100,000 CAD Track B floor (~$140,000 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
-        "match score: 85/100"
-      ]
-    }
-  ],
+  "date": "2026-12-05",
+  "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Senior Manager, Government and External Relations",
-        "company": "Woodfibre LNG",
+        "title": "Senior Manager, Communications",
+        "company": "Concert Properties",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4497809341/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 90,
-      "reasons": [
-        "track: strategic_comms (matched 'external relations')",
-        "sector match: 'lng'",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 90/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Senior Product Marketing Manager, Media Plan Management",
-        "company": "Guideline",
-        "location": "United States; Canada",
-        "comp": null,
-        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702461",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Product marketing leader owning launches, positioning and enablement for Guideline\u2019s media plan management software. Supporting advertisers, agencies and finance teams managing global media investments.",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
-      },
-      "score": 75,
-      "reasons": [
-        "track: product_marketing (matched 'product marketing')",
-        "sector match: 'software'",
-        "Canada-eligible remote (canada)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 75/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Director, Communications",
-        "company": "Capilano University",
-        "location": "North Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4497655087/",
+        "url": "https://www.linkedin.com/jobs/view/4498180894/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
@@ -83,42 +23,43 @@
     },
     {
       "job": {
-        "title": "Indigenous Relations (IR) Engagement Lead",
-        "company": "Raise",
-        "location": "Vancouver, BC",
+        "title": "Content & Communications Specialist",
+        "company": "Altea Healthcare",
+        "location": "Burnaby, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4497843482/",
+        "url": "https://www.linkedin.com/jobs/view/4497310798/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
-      "score": 67,
+      "score": 57,
       "reasons": [
-        "track: strategic_comms (matched 'indigenous relations')",
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
+        "local: Vancouver/BC (burnaby)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 57/100"
       ]
     },
     {
       "job": {
-        "title": "Executive Assistant to the CFO \u2013 Board & Investor Relations",
-        "company": null,
-        "location": "North Vancouver, BC",
-        "comp": null,
-        "url": "https://www.bcjobs.ca/jobs/corporate-finance-coordinator-north-vancouver-1683617",
-        "source": "BCjobs.ca",
-        "raw_description": "Executive Assistant to the CFO \u2013 Board & Investor Relations. North Vancouver, BC",
-        "company_stage": "Unknown \u2014 BCjobs.ca list page doesn't show the employer"
+        "title": "communications manager",
+        "company": "City of Edmonton",
+        "location": "Edmonton (AB)",
+        "comp": "$29.00 to $88.00 hourly",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867769",
+        "source": "Job Bank Canada",
+        "raw_description": "communications manager",
+        "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
-      "score": 57,
+      "score": 45,
       "reasons": [
-        "track: strategic_comms (matched 'investor relations')",
+        "track: strategic_comms (matched 'communications')",
         "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
+        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
+        "match score: 45/100"
       ]
     }
   ]
