@@ -1,66 +1,26 @@
 {
-  "date": "2026-12-05",
-  "strong_matches": [],
-  "imperfect_matches": [
+  "date": "2026-12-06",
+  "strong_matches": [
     {
       "job": {
-        "title": "Senior Manager, Communications",
-        "company": "Concert Properties",
-        "location": "Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4498180894/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 67,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Content & Communications Specialist",
-        "company": "Altea Healthcare",
-        "location": "Burnaby, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4497310798/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 57,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (burnaby)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "communications manager",
-        "company": "City of Edmonton",
-        "location": "Edmonton (AB)",
-        "comp": "$29.00 to $88.00 hourly",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867769",
-        "source": "Job Bank Canada",
-        "raw_description": "communications manager",
+        "title": "Communications Lead",
+        "company": "PH2",
+        "location": "Canada",
+        "comp": "CA$120,000 per year CAD",
+        "url": "https://ph2.bamboohr.com/careers/70",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Communications Lead shaping messaging for Planetary Technologies, which develops ocean-based carbon dioxide removal and storage solutions. Writing scientific content, managing media relations and guiding crisis communications.",
         "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
-      "score": 45,
+      "score": 77,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 45/100"
+        "Canada-eligible remote (canada)",
+        "comp in your $100,000-$150,000 CAD target band (~$120,000 CAD)",
+        "match score: 77/100"
       ]
     }
-  ]
+  ],
+  "imperfect_matches": []
 }
