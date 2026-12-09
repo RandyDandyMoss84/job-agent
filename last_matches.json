@@ -1,26 +1,67 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "strong_matches": [
     {
       "job": {
-        "title": "Communications Lead",
-        "company": "PH2",
-        "location": "Canada",
-        "comp": "CA$120,000 per year CAD",
-        "url": "https://ph2.bamboohr.com/careers/70",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Communications Lead shaping messaging for Planetary Technologies, which develops ocean-based carbon dioxide removal and storage solutions. Writing scientific content, managing media relations and guiding crisis communications.",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
+        "title": "Manager, Policy Communications \u2013 Social Impact",
+        "company": "Instacart",
+        "location": "United States",
+        "comp": "$119,000 - $150,000 per year",
+        "url": "https://boards.greenhouse.io/instacart/jobs/8464663",
+        "source": "Remote Rocketship",
+        "raw_description": "Policy communications manager advancing Instacart\u2019s grocery delivery mission across Western U.S. and Canada. Leading regional press, Canadian policy, and social-impact storytelling.",
+        "company_stage": "Early-Stage Venture (round type doesn't pin down stage)"
       },
-      "score": 77,
+      "score": 67,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "Canada-eligible remote (canada)",
+        "comp in your $100,000-$150,000 CAD target band (~$207,000 CAD) \u2014 above your ceiling, still shown",
+        "match score: 67/100"
+      ]
+    }
+  ],
+  "imperfect_matches": [
+    {
+      "job": {
+        "title": "Head of Communications (Remote)",
+        "company": "Crewlia",
+        "location": "Canada",
+        "comp": null,
+        "url": "https://www.linkedin.com/jobs/view/4499264147/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
+      },
+      "score": 67,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "Canada-eligible remote (canada)",
-        "comp in your $100,000-$150,000 CAD target band (~$120,000 CAD)",
-        "match score: 77/100"
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 67/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Marketing Communications Specialist",
+        "company": "GroupHEALTH Benefit Solutions",
+        "location": "Surrey, BC",
+        "comp": null,
+        "url": "https://www.linkedin.com/jobs/view/4498614941/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
+      },
+      "score": 57,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "local: Vancouver/BC (, bc)",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 57/100"
       ]
     }
-  ],
-  "imperfect_matches": []
+  ]
 }
