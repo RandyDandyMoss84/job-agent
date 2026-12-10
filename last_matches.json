@@ -1,15 +1,56 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "strong_matches": [
     {
       "job": {
-        "title": "Manager, Policy Communications \u2013 Social Impact",
+        "title": "communications director",
+        "company": "School District No. 39 (Vancouver School Board)",
+        "location": "Vancouver (BC)",
+        "comp": "$173,423.00 annually",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890677",
+        "source": "Job Bank Canada",
+        "raw_description": "communications director",
+        "company_stage": "Unknown \u2014 no company-stage data available from this source"
+      },
+      "score": 77,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "local: Vancouver/BC (vancouver)",
+        "comp in your $100,000-$150,000 CAD target band (~$173,423 CAD) \u2014 above your ceiling, still shown",
+        "match score: 77/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Principal Product Marketing Manager",
+        "company": "StackAdapt",
+        "location": "Canada; United States",
+        "comp": "CA$114,400 - CA$157,300 per year CAD",
+        "url": "https://boards.greenhouse.io/stackadapt/jobs/4529261009",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Principal Product Marketing Manager driving partner marketing, co-sell motions, and integrations for StackAdapt\u2019s AI-powered advertising platform. Building sales enablement and account-based programs to scale marketer adoption.",
+        "company_stage": "Funded (Private Equity Round - StackAdapt) \u2014 stage unclear from round type"
+      },
+      "score": 75,
+      "reasons": [
+        "track: product_marketing (matched 'product marketing')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "Track B \u2014 sector not required",
+        "Canada-eligible remote (canada)",
+        "comp meets the $100,000 CAD Track B floor (~$157,300 CAD) \u2014 no upper target, comp is a trade-off vs. equity here",
+        "match score: 75/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Manager, Policy Communications \u2013 West, Canada & Social Impact",
         "company": "Instacart",
-        "location": "United States",
-        "comp": "$119,000 - $150,000 per year",
-        "url": "https://boards.greenhouse.io/instacart/jobs/8464663",
-        "source": "Remote Rocketship",
-        "raw_description": "Policy communications manager advancing Instacart\u2019s grocery delivery mission across Western U.S. and Canada. Leading regional press, Canadian policy, and social-impact storytelling.",
+        "location": "Canada",
+        "comp": "CA$138,000 - CA$145,350 per year CAD",
+        "url": "https://boards.greenhouse.io/instacart/jobs/8469590",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Policy communications manager advancing Instacart\u2019s grocery delivery mission across Canada and Western states. Leading media relations, Canadian policy messaging, and social impact storytelling.",
         "company_stage": "Early-Stage Venture (round type doesn't pin down stage)"
       },
       "score": 67,
@@ -18,7 +59,7 @@
         "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "Canada-eligible remote (canada)",
-        "comp in your $100,000-$150,000 CAD target band (~$207,000 CAD) \u2014 above your ceiling, still shown",
+        "comp in your $100,000-$150,000 CAD target band (~$145,350 CAD)",
         "match score: 67/100"
       ]
     }
@@ -26,30 +67,51 @@
   "imperfect_matches": [
     {
       "job": {
-        "title": "Head of Communications (Remote)",
-        "company": "Crewlia",
-        "location": "Canada",
+        "title": "Senior Manager, Sustainability Communications",
+        "company": "Altis",
+        "location": "North Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4499264147/",
+        "url": "https://www.linkedin.com/jobs/view/4499021580/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
-      "score": 67,
+      "score": 90,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada-eligible remote (canada)",
+        "sector match: 'sustainability'",
+        "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 90/100"
       ]
     },
     {
       "job": {
-        "title": "Marketing Communications Specialist",
-        "company": "GroupHEALTH Benefit Solutions",
-        "location": "Surrey, BC",
+        "title": "Communications & Engagement Coordinator, full-time, Net Zero Atlantic, Halifax, Nova Scotia / Hybrid",
+        "company": null,
+        "location": null,
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4498614941/",
+        "url": "https://goodwork.ca/jobs/communications-public-relations-marketing-and-journalism-jobs-77044",
+        "source": "GoodWork.ca",
+        "raw_description": "Communications & Engagement Coordinator, full-time, Net Zero Atlantic, Halifax, Nova Scotia / Hybrid",
+        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
+      },
+      "score": 68,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "sector match: 'net zero'",
+        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 68/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Strategic Communications Representative",
+        "company": "UFCW 1518",
+        "location": "New Westminster, BC",
+        "comp": null,
+        "url": "https://www.linkedin.com/jobs/view/4496494501/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
@@ -61,6 +123,27 @@
         "local: Vancouver/BC (, bc)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
         "match score: 57/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Contrat en communications / Communications Contract, plein temps, L\u2019Institut pour l'abordabilit\u00e9 climatique, Montr\u00e9al / Qu\u00e9bec...",
+        "company": null,
+        "location": null,
+        "comp": null,
+        "url": "https://goodwork.ca/jobs/emplois-en-communications-77049",
+        "source": "GoodWork.ca",
+        "raw_description": "Contrat en communications / Communications Contract, plein temps, L\u2019Institut pour l'abordabilit\u00e9 climatique, Montr\u00e9al / Qu\u00e9bec...",
+        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
+      },
+      "score": 45,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 45/100"
       ]
     }
   ]
