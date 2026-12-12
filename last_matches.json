@@ -1,82 +1,105 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Head of Marketing and Sales",
-        "company": "VEGAIN Nutrition",
-        "location": "Vancouver, BC",
+        "title": "Product Marketing Lead",
+        "company": "Kiss My Apps",
+        "location": "Worldwide; Canada-eligible",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4499617048/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
+        "url": "https://jobs.ashbyhq.com/kissmyapps/8f27c8d4-60c7-4aba-b63e-f209f111cce4",
+        "source": "Remote Rocketship (CA)",
+        "raw_description": "Product Marketing Lead driving web-funnel growth and subscription monetization for Kiss My Apps\u2019 AI productivity product Chillio. Leading experimentation and a three-person PMM team.",
+        "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
       "score": 75,
       "reasons": [
-        "track: product_marketing (matched 'head of marketing')",
+        "track: product_marketing (matched 'product marketing')",
         "Track B \u2014 sector not required",
-        "local: Vancouver/BC (vancouver)",
+        "Canada-eligible remote (canada)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
         "match score: 75/100"
       ]
     },
     {
       "job": {
-        "title": "Director, Communications and Engagement",
-        "company": "Vancouver School Board",
+        "title": "Senior Advisor, Government Relations (British Columbia and Yukon)",
+        "company": "Mitacs",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4499085114/",
+        "url": "https://www.linkedin.com/jobs/view/4499740715/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
       "score": 67,
+      "reasons": [
+        "track: strategic_comms (matched 'government relations')",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "local: Vancouver/BC (vancouver)",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 67/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Communications Specialist (1-year Contract)",
+        "company": "Tru Cooperative Bank",
+        "location": "Langley, BC",
+        "comp": null,
+        "url": "https://www.linkedin.com/jobs/view/4494074735/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
+      },
+      "score": 57,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
+        "local: Vancouver/BC (, bc)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 57/100"
       ]
     },
     {
       "job": {
-        "title": "Head of Public Relations",
-        "company": "Jetson",
-        "location": "North Vancouver",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4498232867/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 67,
-      "reasons": [
-        "track: strategic_comms (matched 'public relations')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Senior Communications Consultant",
-        "company": "Workiy Inc.",
-        "location": "Canada",
-        "comp": null,
-        "url": "https://workiy.zohorecruit.com/jobs/careers/574222000027917006/Senior-Communications-Consultant?source=CareerSite",
-        "source": "Remote Rocketship (CA)",
-        "raw_description": "Senior communications consultant supporting a digital healthcare transformation initiative. Developing strategic messaging, stakeholder engagement, change-management communications, and media-relations content.",
+        "title": "director, communications",
+        "company": "City of Edmonton",
+        "location": "Edmonton (AB)",
+        "comp": "$29.00 to $88.00 hourly",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914527",
+        "source": "Job Bank Canada",
+        "raw_description": "director, communications",
         "company_stage": "Unknown \u2014 no company-stage data available from this source"
       },
-      "score": 67,
+      "score": 55,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada-eligible remote (canada)",
+        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 55/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Development and Communications Manager, Swan Lake Nature Sanctuary, Victoria BC",
+        "company": null,
+        "location": null,
+        "comp": null,
+        "url": "https://goodwork.ca/jobs/non-profit-fundraising-development-and-communications-jobs-77065",
+        "source": "GoodWork.ca",
+        "raw_description": "Development and Communications Manager, Swan Lake Nature Sanctuary, Victoria BC",
+        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
+      },
+      "score": 45,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 45/100"
       ]
     }
   ]
