@@ -1,17 +1,37 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Senior Manager Communications",
+        "title": "Administration & Communications Coordinator, Ottawa Climate Action Fund, Ottawa ON",
         "company": null,
+        "location": null,
+        "comp": null,
+        "url": "https://goodwork.ca/jobs/administration-and-communications-coordinator-jobs-77115",
+        "source": "GoodWork.ca",
+        "raw_description": "Administration & Communications Coordinator, Ottawa Climate Action Fund, Ottawa ON",
+        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
+      },
+      "score": 68,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "sector match: 'climate'",
+        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 68/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Senior Communications Manager",
+        "company": "Swim Recruiting",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.bcjobs.ca/jobs/senior-manager-communications-vancouver-1685450",
-        "source": "BCjobs.ca",
-        "raw_description": "Senior Manager Communications. Vancouver, BC",
-        "company_stage": "Unknown \u2014 BCjobs.ca list page doesn't show the employer"
+        "url": "https://www.linkedin.com/jobs/view/4502175431/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
       },
       "score": 67,
       "reasons": [
@@ -24,11 +44,11 @@
     },
     {
       "job": {
-        "title": "Communications and Community Outreach Specialist",
-        "company": "The University of British Columbia",
+        "title": "Communications and Analytics Specialist",
+        "company": "BCNET",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4502769478/",
+        "url": "https://www.linkedin.com/jobs/view/4503270883/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
@@ -44,44 +64,22 @@
     },
     {
       "job": {
-        "title": "Community Engagement Coordinator, Jan.-June, 30 & under, Oakvillegreen Conservation Association, Oakville ON",
-        "company": null,
-        "location": null,
+        "title": "Investor Relations Manager",
+        "company": "Hungerford Properties",
+        "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://goodwork.ca/jobs/urban-sustainability-education-programs-green-living-sustainable-living-77110",
-        "source": "GoodWork.ca",
-        "raw_description": "Community Engagement Coordinator, Jan.-June, 30 & under, Oakvillegreen Conservation Association, Oakville ON",
-        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
+        "url": "https://www.linkedin.com/jobs/view/4501836781/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
       },
-      "score": 45,
+      "score": 57,
       "reasons": [
-        "track: strategic_comms (matched 'community engagement')",
+        "track: strategic_comms (matched 'investor relations')",
         "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
+        "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 45/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "communications manager",
-        "company": "City of Edmonton",
-        "location": "Edmonton (AB)",
-        "comp": "$29.00 to $88.00 hourly",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940664",
-        "source": "Job Bank Canada",
-        "raw_description": "communications manager",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
-      },
-      "score": 45,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 45/100"
+        "match score: 57/100"
       ]
     }
   ]
