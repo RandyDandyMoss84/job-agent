@@ -1,147 +1,24 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Community and/or Indigenous Relations Opportunities (Manager), Tilbury LNG Expansion",
-        "company": "FortisBC",
-        "location": "Surrey, BC",
+        "title": "Marketing & Communications Senior Consultant ( 14 - month FTC)",
+        "company": "Deloitte",
+        "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4478180809/",
+        "url": "https://www.linkedin.com/jobs/view/4504172374/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
-      "score": 80,
-      "reasons": [
-        "track: strategic_comms (matched 'indigenous relations')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "sector match: 'lng'",
-        "local: Vancouver/BC (, bc)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 80/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Director of Advocacy & Government Affairs, full-time, Better Environmentally Sound Transportation, Vancouver BC",
-        "company": null,
-        "location": null,
-        "comp": null,
-        "url": "https://goodwork.ca/jobs/non-profit-leadership-government-relations-public-policy-advocacy-campaigns-77132",
-        "source": "GoodWork.ca",
-        "raw_description": "Director of Advocacy & Government Affairs, full-time, Better Environmentally Sound Transportation, Vancouver BC",
-        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
-      },
       "score": 67,
       "reasons": [
-        "track: strategic_comms (matched 'government affairs')",
+        "track: strategic_comms (matched 'communications')",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
         "match score: 67/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "communications director",
-        "company": "Universit\u00e9 du Qu\u00e9bec",
-        "location": "Qu\u00e9bec (QC)",
-        "comp": "$183,311.00 annually",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50956044",
-        "source": "Job Bank Canada",
-        "raw_description": "communications director",
-        "company_stage": "Unknown \u2014 no company-stage data available from this source"
-      },
-      "score": 65,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
-        "comp in your $100,000-$150,000 CAD target band (~$183,311 CAD) \u2014 above your ceiling, still shown",
-        "match score: 65/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Digital Communications Coordinator",
-        "company": "s\u0259lilw\u0259ta\u0335 (Tsleil-Waututh Nation)",
-        "location": "North Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4503404674/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 57,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "External Communications Strategist (18-Month Contract)",
-        "company": "Vancity",
-        "location": "Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4503281920/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 57,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Student job: Digital Marketing and Communications, remote, part-time, Feb.-March, Pelee Island Bird Observatory, anywhere in Ontario",
-        "company": null,
-        "location": null,
-        "comp": null,
-        "url": "https://goodwork.ca/jobs/student-jobs-in-digital-marketing-and-communications-77129",
-        "source": "GoodWork.ca",
-        "raw_description": "Student job: Digital Marketing and Communications, remote, part-time, Feb.-March, Pelee Island Bird Observatory, anywhere in Ontario",
-        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
-      },
-      "score": 57,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada-eligible remote (GoodWork.ca)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Conservation and Communications Technician, Jan-March, 30 & under, Mississippi Madawaska Land Trust, Carleton Place, Ontario",
-        "company": null,
-        "location": null,
-        "comp": null,
-        "url": "https://goodwork.ca/jobs/conservation-and-stewardship-non-profit-communications-and-community-engagement-jobs-77133",
-        "source": "GoodWork.ca",
-        "raw_description": "Conservation and Communications Technician, Jan-March, 30 & under, Mississippi Madawaska Land Trust, Carleton Place, Ontario",
-        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
-      },
-      "score": 45,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "Canada, but outside BC and not marked remote \u2014 likely onsite elsewhere, verify relocation/remote before applying",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 45/100"
       ]
     }
   ]
