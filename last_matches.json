@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Marketing & Communications Senior Consultant ( 14 - month FTC)",
-        "company": "Deloitte",
+        "title": "Director of Advocacy & Government Affairs",
+        "company": "GoodWork.ca",
         "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4504172374/",
+        "url": "https://www.linkedin.com/jobs/view/4503321851/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
       "score": 67,
       "reasons": [
-        "track: strategic_comms (matched 'communications')",
+        "track: strategic_comms (matched 'government affairs')",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
