@@ -1,24 +1,26 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Director of Advocacy & Government Affairs",
-        "company": "GoodWork.ca",
-        "location": "Vancouver, BC",
+        "title": "Communications and Design Specialist, full-time, Sierra Club BC, Victoria/Vancouver or remote in BC",
+        "company": null,
+        "location": null,
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4503321851/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
+        "url": "https://goodwork.ca/jobs/graphic-design-jobs-77169",
+        "source": "GoodWork.ca",
+        "raw_description": "Communications and Design Specialist, full-time, Sierra Club BC, Victoria/Vancouver or remote in BC",
+        "company_stage": "Unknown \u2014 GoodWork.ca doesn't expose company name separately"
       },
-      "score": 67,
+      "score": 57,
       "reasons": [
-        "track: strategic_comms (matched 'government affairs')",
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 57/100"
       ]
     }
   ]
