@@ -1,72 +1,34 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Senior Advisor, Public Affairs",
-        "company": "BC Dairy Association",
-        "location": "City of Langley, BC",
+        "title": "Real Estate Development - Senior Manager/Manager, Chief of Staff to EVP, Real Estate Development",
+        "company": null,
+        "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4504891763/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
+        "url": "https://www.bcjobs.ca/jobs/real-estate-development-senior-manager-manager-real-estate-development-enablement-canada-1669438",
+        "source": "BCjobs.ca",
+        "raw_description": "Real Estate Development - Senior Manager/Manager, Chief of Staff to EVP, Real Estate Development. Vancouver, BC",
+        "company_stage": "Unknown \u2014 BCjobs.ca list page doesn't show the employer"
       },
-      "score": 67,
+      "score": 75,
       "reasons": [
-        "track: strategic_comms (matched 'public affairs')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (, bc)",
+        "track: strategic_comms (matched 'chief of staff')",
+        "sector match: 'real estate development'",
+        "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 75/100"
       ]
     },
     {
       "job": {
-        "title": "Senior Advisor, Public Affairs and Communications",
-        "company": "Recreation Vehicle Dealers Association (RVDA) of Canada",
+        "title": "Communications and Design Specialist",
+        "company": "GoodWork.ca",
         "location": "Greater Vancouver Metropolitan Area",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4504017887/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 67,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Marketing and Communications Coordinator",
-        "company": "Ally Global Foundation",
-        "location": "Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4504082119/",
-        "source": "LinkedIn job-alert email",
-        "raw_description": ""
-      },
-      "score": 57,
-      "reasons": [
-        "track: strategic_comms (matched 'communications')",
-        "no explicit seniority keyword in title \u2014 check manually",
-        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
-        "local: Vancouver/BC (vancouver)",
-        "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 57/100"
-      ]
-    },
-    {
-      "job": {
-        "title": "Communications Specialist Online",
-        "company": "Sanya'k\u0313ula",
-        "location": "Vancouver, BC",
-        "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4504040581/",
+        "url": "https://www.linkedin.com/jobs/view/4504415224/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
