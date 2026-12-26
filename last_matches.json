@@ -1,24 +1,45 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "strong_matches": [],
   "imperfect_matches": [
     {
       "job": {
-        "title": "Communications & Engagement Lead",
-        "company": "CBI Health",
-        "location": "North Vancouver, BC",
+        "title": "Marketing & Communications Specialist",
+        "company": "Bennett Jones",
+        "location": "Vancouver, BC",
         "comp": null,
-        "url": "https://www.linkedin.com/jobs/view/4505603353/",
+        "url": "https://www.linkedin.com/jobs/view/4495437460/",
         "source": "LinkedIn job-alert email",
         "raw_description": ""
       },
-      "score": 67,
+      "score": 57,
       "reasons": [
         "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
         "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
         "local: Vancouver/BC (vancouver)",
         "comp not listed \u2014 flagged as unknown, kept in digest",
-        "match score: 67/100"
+        "match score: 57/100"
+      ]
+    },
+    {
+      "job": {
+        "title": "Communications Coordinator - Social Media",
+        "company": "Simon Fraser University",
+        "location": "Burnaby, BC",
+        "comp": null,
+        "url": "https://www.linkedin.com/jobs/view/4504206508/",
+        "source": "LinkedIn job-alert email",
+        "raw_description": ""
+      },
+      "score": 57,
+      "reasons": [
+        "track: strategic_comms (matched 'communications')",
+        "no explicit seniority keyword in title \u2014 check manually",
+        "no target-sector signal found in the posting text \u2014 kept anyway, scored lower; check what the employer does",
+        "local: Vancouver/BC (burnaby)",
+        "comp not listed \u2014 flagged as unknown, kept in digest",
+        "match score: 57/100"
       ]
     }
   ]
